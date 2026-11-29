@@ -22,3 +22,4 @@
 | [Josephus Problem 1](https://cses.fi/problemset/task/2162)           | [Solution](JosephusProblem.java)            |
 | [Josephus Problem 2](https://cses.fi/problemset/task/2163)           | [Solution](JosephusProblem2.java)            |
 | [Nested Ranges Check](https://cses.fi/problemset/task/2168)           | [Solution](NestedRangesCheck.java)            |
+| [Nested Ranges Count](https://cses.fi/problemset/task/2169)           | [Solution](NestedRangesCount.java)            |
