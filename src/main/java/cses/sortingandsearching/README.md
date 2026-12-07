@@ -24,3 +24,4 @@
 | [Nested Ranges Check](https://cses.fi/problemset/task/2168)           | [Solution](NestedRangesCheck.java)            |
 | [Nested Ranges Count](https://cses.fi/problemset/task/2169)           | [Solution](NestedRangesCount.java)            |
 | [Room Allocation](https://cses.fi/problemset/task/1164)           | [Solution](RoomAllocation.java)            |
+| [Factory Machines](https://cses.fi/problemset/task/1620)           | [Solution](FactoryMachines.java)            |
