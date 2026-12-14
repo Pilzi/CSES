@@ -26,3 +26,4 @@
 | [Room Allocation](https://cses.fi/problemset/task/1164)           | [Solution](RoomAllocation.java)            |
 | [Factory Machines](https://cses.fi/problemset/task/1620)           | [Solution](FactoryMachines.java)            |
 | [Tasks and Deadlines](https://cses.fi/problemset/task/1630)           | [Solution](TasksAndDeadlines.java)            |
+| [Reading Books](https://cses.fi/problemset/task/1631)           | [Solution](ReadingBooks.java)            |
