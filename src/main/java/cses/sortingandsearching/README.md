@@ -20,10 +20,11 @@
 | [Distinct Values Subarrays](https://cses.fi/problemset/task/3420/)   | [Solution](DistinctValuesSubarrays.java)    |
 | [Distinct Values Subsequences](https://cses.fi/problemset/task/3421) | [Solution](DistinctValuesSubsequences.java) |
 | [Josephus Problem 1](https://cses.fi/problemset/task/2162)           | [Solution](JosephusProblem.java)            |
-| [Josephus Problem 2](https://cses.fi/problemset/task/2163)           | [Solution](JosephusProblem2.java)            |
-| [Nested Ranges Check](https://cses.fi/problemset/task/2168)           | [Solution](NestedRangesCheck.java)            |
-| [Nested Ranges Count](https://cses.fi/problemset/task/2169)           | [Solution](NestedRangesCount.java)            |
-| [Room Allocation](https://cses.fi/problemset/task/1164)           | [Solution](RoomAllocation.java)            |
-| [Factory Machines](https://cses.fi/problemset/task/1620)           | [Solution](FactoryMachines.java)            |
-| [Tasks and Deadlines](https://cses.fi/problemset/task/1630)           | [Solution](TasksAndDeadlines.java)            |
-| [Reading Books](https://cses.fi/problemset/task/1631)           | [Solution](ReadingBooks.java)            |
+| [Josephus Problem 2](https://cses.fi/problemset/task/2163)           | [Solution](JosephusProblem2.java)           |
+| [Nested Ranges Check](https://cses.fi/problemset/task/2168)          | [Solution](NestedRangesCheck.java)          |
+| [Nested Ranges Count](https://cses.fi/problemset/task/2169)          | [Solution](NestedRangesCount.java)          |
+| [Room Allocation](https://cses.fi/problemset/task/1164)              | [Solution](RoomAllocation.java)             |
+| [Factory Machines](https://cses.fi/problemset/task/1620)             | [Solution](FactoryMachines.java)            |
+| [Tasks and Deadlines](https://cses.fi/problemset/task/1630)          | [Solution](TasksAndDeadlines.java)          |
+| [Reading Books](https://cses.fi/problemset/task/1631)                | [Solution](ReadingBooks.java)               |
+| [Sum of Three Values](https://cses.fi/problemset/task/1641)          | [Solution](SumOfThreeValues.java)           |
