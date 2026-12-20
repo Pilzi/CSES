@@ -28,3 +28,4 @@
 | [Tasks and Deadlines](https://cses.fi/problemset/task/1630)          | [Solution](TasksAndDeadlines.java)          |
 | [Reading Books](https://cses.fi/problemset/task/1631)                | [Solution](ReadingBooks.java)               |
 | [Sum of Three Values](https://cses.fi/problemset/task/1641)          | [Solution](SumOfThreeValues.java)           |
+| [Sum of Four Values](https://cses.fi/problemset/task/1642)           | [Solution](SumOfFourValues.java)            |
