@@ -29,3 +29,4 @@
 | [Reading Books](https://cses.fi/problemset/task/1631)                | [Solution](ReadingBooks.java)               |
 | [Sum of Three Values](https://cses.fi/problemset/task/1641)          | [Solution](SumOfThreeValues.java)           |
 | [Sum of Four Values](https://cses.fi/problemset/task/1642)           | [Solution](SumOfFourValues.java)            |
+| [Nearest Smaller Values](https://cses.fi/problemset/task/1645)       | [Solution](NearestSmallerValues.java)       |
